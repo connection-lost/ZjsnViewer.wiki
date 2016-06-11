@@ -1,6 +1,6 @@
-
+| 描述   |      API      |
+|----------|:-------------:|
 | 获取cookie | /index/passportLogin/USERNAME/PASSWORD |
-|--|--|
 | URL | login.jr.moefantasy.com |
 | 用户登录 | /index/login/UID |
 | URL | s10.jr.moefantasy.com |
